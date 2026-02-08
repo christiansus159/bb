@@ -127,9 +127,8 @@ note.setAttribute("aria-live", "polite");
 note.innerHTML = `
   <p class="note-title">A little secret for you, ${escapeHtml(NICKNAME)} ✨</p>
   <p class="small" style="margin:0;">
-    If you ever have a day that feels heavy, come back here and remember this:
+    If you ever have a day that feels heavy, you can always chat me and remember this:
     I love you in the big moments, and I love you just as much in the quiet ones.
-    You don’t have to earn my tenderness, Paney—you already have it.
   </p>
 `;
 heroSection.insertAdjacentElement("afterend", note);
